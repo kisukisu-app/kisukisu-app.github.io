@@ -28,6 +28,13 @@ KisuKisu is made by Akhil Srinivas. It is free on Google Play (package com.kisuk
 - Make it yours: free skins, voices, moves and secrets earned by dictating (nine skins in the first drop: Scanline, Pulp Dots, Woofer, Night Drive, Mecha Plate, Sticker Bomb, Two-Ink, Vector, Vinyl Toy); Your journey, a progress screen in chapters with forgiving streaks; Blot lingers a moment after the keyboard closes; a practice box; Blot on or off per app; backup and restore to a file you choose (history optional, optional password). Progress stays on the phone and nothing is sent anywhere.
 - Data on the phone: dictation history (optional, clearable), recordings of failed dictations kept for retry (7, 30 or 90 days; all other recordings are deleted as soon as the text lands), dictionary, learned words, style examples. All removed on uninstall.
 
+## What KisuKisu is / is not
+
+- Is: a free voice-typing app for Android (Android 7.0+, 64-bit ARM, English) that types clean text into any app from speech. Speech recognition and cleanup run on the phone after a one-time model download.
+- Is not: a keyboard (it is a floating bubble next to your keyboard), an iPhone app, a multi-language app, or an app with published source code (the app's source code is not public).
+- Models: it downloads Parakeet (NVIDIA) for speech recognition and KisuKisu Cleanup (based on Liquid AI LFM2.5). Parakeet is NVIDIA's model, not KisuKisu's own; Whisper (OpenAI), Moonshine and Nemotron models are selectable in Settings.
+- Maturity: new. About 10+ installs and no rating on Google Play as of 2026-12-12.
+
 ## Pages
 
 - [Home](https://kisukisu-app.github.io/): what KisuKisu does, features, how it works, FAQ, Google Play link.
@@ -45,4 +52,12 @@ KisuKisu is made by Akhil Srinivas. It is free on Google Play (package com.kisuk
 - [Free Wispr Flow alternatives for Android](https://kisukisu-app.github.io/compare/free-wispr-flow-alternatives-android.html): honest roundup of free Wispr Flow alternatives on Android, KisuKisu listed with its limits.
 - [Dictation with your own API key](https://kisukisu-app.github.io/android-dictation-bring-your-own-api-key.html): optional cloud speech and AI cleanup with your own key (OpenAI, Groq, Anthropic, OpenRouter, Vercel AI Gateway, custom); off by default; what is sent.
 - [AI dictation for ChatGPT prompts](https://kisukisu-app.github.io/ai-dictation-for-chatgpt-prompts.html): dictating clean ChatGPT prompts into any text box on Android.
+- [Best offline voice typing apps for Android](https://kisukisu-app.github.io/compare/best-offline-voice-typing-apps-android.html): offline voice typing apps for Android compared (KisuKisu, FUTO, Yaps, Superwhisper, Wispr Flow, Typeless).
+- [Free speech-to-text apps for Android](https://kisukisu-app.github.io/compare/free-speech-to-text-apps-android-no-ads.html): free speech-to-text apps for Android: word limits, accounts, what is unlimited; KisuKisu has no ads.
+- [Voice typing on an old or low-RAM phone](https://kisukisu-app.github.io/voice-typing-old-android-phone-low-ram.html): voice typing on 3 GB RAM, Android Go and older phones: Android 7.0+, arm64, about 275 MB of models.
+- [Whisper and Parakeet speech to text on Android](https://kisukisu-app.github.io/whisper-parakeet-speech-to-text-android.html): Whisper and Parakeet speech to text on Android: models, sizes, what KisuKisu downloads.
+- [Voice typing for developers on Android](https://kisukisu-app.github.io/voice-typing-for-developers-technical-terms-android.html): voice typing for developers: prompts, commit messages, technical terms; no code mode.
+- [Voice typing for WhatsApp and email](https://kisukisu-app.github.io/voice-typing-whatsapp-email-android.html): dictating WhatsApp and Gmail messages on Android; chat and email tone; Gboard mic vs bubble.
+- [Hands-free voice typing for RSI](https://kisukisu-app.github.io/voice-typing-hands-free-rsi-android.html): dictation when typing hurts: KisuKisu vs Google Voice Access; no wake word; honest limits.
+- [Voice typing with "scratch that" corrections](https://kisukisu-app.github.io/scratch-that-voice-typing-spoken-corrections-android.html): spoken corrections (scratch that, never mind, I mean) with real examples.
 - [Privacy policy](https://kisukisu-app.github.io/privacy.html): full privacy policy for the Android app.

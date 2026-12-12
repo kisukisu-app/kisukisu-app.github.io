@@ -25,6 +25,14 @@ KisuKisu is voice typing for Android. You talk the way you normally do, with the
 | [Free Wispr Flow alternatives for Android](https://kisukisu-app.github.io/compare/free-wispr-flow-alternatives-android.html) | Honest roundup of free options |
 | [Dictation with your own API key](https://kisukisu-app.github.io/android-dictation-bring-your-own-api-key.html) | Optional cloud speech and cleanup with your own key |
 | [AI dictation for ChatGPT prompts](https://kisukisu-app.github.io/ai-dictation-for-chatgpt-prompts.html) | Dictating clean prompts into any text box |
+| [Best offline voice typing apps for Android](https://kisukisu-app.github.io/compare/best-offline-voice-typing-apps-android.html) | Which apps work offline, compared |
+| [Free speech-to-text apps for Android](https://kisukisu-app.github.io/compare/free-speech-to-text-apps-android-no-ads.html) | What is free, with limits and accounts |
+| [Voice typing on an old or low-RAM phone](https://kisukisu-app.github.io/voice-typing-old-android-phone-low-ram.html) | 3 GB RAM, Android Go and older phones |
+| [Whisper and Parakeet speech to text on Android](https://kisukisu-app.github.io/whisper-parakeet-speech-to-text-android.html) | Models behind on-device speech to text |
+| [Voice typing for developers on Android](https://kisukisu-app.github.io/voice-typing-for-developers-technical-terms-android.html) | Prompts, commit messages, technical terms |
+| [Voice typing for WhatsApp and email](https://kisukisu-app.github.io/voice-typing-whatsapp-email-android.html) | Chat and email dictation |
+| [Hands-free voice typing for RSI](https://kisukisu-app.github.io/voice-typing-hands-free-rsi-android.html) | Tap-to-talk vs Voice Access, honestly |
+| [Voice typing with "scratch that" corrections](https://kisukisu-app.github.io/scratch-that-voice-typing-spoken-corrections-android.html) | "Scratch that" and "I mean" corrections |
 | [Privacy policy](https://kisukisu-app.github.io/privacy.html) | What the app processes and where |
 
 Also here: `sitemap.xml`, `robots.txt`, and `llms.txt`, a plain-text summary for AI assistants.
