@@ -18,6 +18,13 @@ KisuKisu is voice typing for Android. You talk the way you normally do, with the
 | [Will it run on my phone?](https://kisukisu-app.github.io/will-it-run-on-my-phone.html) | Android version, RAM, model sizes |
 | [KisuKisu vs Gboard voice typing](https://kisukisu-app.github.io/compare/gboard-voice-typing.html) | An honest side-by-side |
 | [A Wispr Flow alternative for Android](https://kisukisu-app.github.io/compare/wispr-flow-alternative-android.html) | On-device vs cloud, honestly compared |
+| [KisuKisu vs Typeless](https://kisukisu-app.github.io/compare/kisukisu-vs-typeless.html) | On-device vs cloud, account, price, languages |
+| [KisuKisu vs FUTO Voice Input](https://kisukisu-app.github.io/compare/kisukisu-vs-futo-voice-input.html) | Two offline options, compared |
+| [KisuKisu vs Yaps](https://kisukisu-app.github.io/compare/kisukisu-vs-yaps.html) | Bubble vs full voice keyboard |
+| [KisuKisu vs Superwhisper](https://kisukisu-app.github.io/compare/kisukisu-vs-superwhisper.html) | Superwhisper's Android app vs KisuKisu |
+| [Free Wispr Flow alternatives for Android](https://kisukisu-app.github.io/compare/free-wispr-flow-alternatives-android.html) | Honest roundup of free options |
+| [Dictation with your own API key](https://kisukisu-app.github.io/android-dictation-bring-your-own-api-key.html) | Optional cloud speech and cleanup with your own key |
+| [AI dictation for ChatGPT prompts](https://kisukisu-app.github.io/ai-dictation-for-chatgpt-prompts.html) | Dictating clean prompts into any text box |
 | [Privacy policy](https://kisukisu-app.github.io/privacy.html) | What the app processes and where |
 
 Also here: `sitemap.xml`, `robots.txt`, and `llms.txt`, a plain-text summary for AI assistants.

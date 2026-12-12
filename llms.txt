@@ -38,4 +38,11 @@ KisuKisu is made by Akhil Srinivas. It is free on Google Play (package com.kisuk
 - [Will it run on my phone?](https://kisukisu-app.github.io/will-it-run-on-my-phone.html): Android version, 64-bit, RAM tiers, storage, and every model with its size.
 - [KisuKisu vs Gboard voice typing](https://kisukisu-app.github.io/compare/gboard-voice-typing.html): side-by-side with Gboard's built-in voice typing.
 - [Wispr Flow alternative for Android](https://kisukisu-app.github.io/compare/wispr-flow-alternative-android.html): how KisuKisu compares to Wispr Flow on Android.
+- [KisuKisu vs Typeless](https://kisukisu-app.github.io/compare/kisukisu-vs-typeless.html): honest side-by-side with Typeless on Android: on-device vs cloud, account, price, languages.
+- [KisuKisu vs FUTO Voice Input](https://kisukisu-app.github.io/compare/kisukisu-vs-futo-voice-input.html): two offline Android voice input options compared: cleanup, price, install base, source code.
+- [KisuKisu vs Yaps](https://kisukisu-app.github.io/compare/kisukisu-vs-yaps.html): floating bubble vs full voice keyboard; both on-device on Android.
+- [KisuKisu vs Superwhisper](https://kisukisu-app.github.io/compare/kisukisu-vs-superwhisper.html): Superwhisper's Android app (bubble, Android 13+) compared with KisuKisu.
+- [Free Wispr Flow alternatives for Android](https://kisukisu-app.github.io/compare/free-wispr-flow-alternatives-android.html): honest roundup of free Wispr Flow alternatives on Android, KisuKisu listed with its limits.
+- [Dictation with your own API key](https://kisukisu-app.github.io/android-dictation-bring-your-own-api-key.html): optional cloud speech and AI cleanup with your own key (OpenAI, Groq, Anthropic, OpenRouter, Vercel AI Gateway, custom); off by default; what is sent.
+- [AI dictation for ChatGPT prompts](https://kisukisu-app.github.io/ai-dictation-for-chatgpt-prompts.html): dictating clean ChatGPT prompts into any text box on Android.
 - [Privacy policy](https://kisukisu-app.github.io/privacy.html): full privacy policy for the Android app.
